@@ -6,4 +6,4 @@
 
 ### Навигация:
 
-Проект 1: Clicker Simulator
+Проект 1: Clicker Simulator *(12.17.2026)*
